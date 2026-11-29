@@ -4,8 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b28">
-  <meta name="description" content="Kagelec-Services, électricien à Saint-Martin-le-Vinoux : installation, rénovation, maintenance et dépannage électrique.">
-  <title>Kagelec-Services | Électricien à Saint-Martin-le-Vinoux</title>
+  <meta name="description" content="Électricien à Saint-Martin-le-Vinoux, Kagelec-Services accompagne particuliers et professionnels pour l’installation, la rénovation, la maintenance et le dépannage électrique. Contactez-nous pour un devis.">
+  <link rel="canonical" href="https://kagelec-services.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Kagelec-Services">
+  <meta property="og:url" content="https://kagelec-services.fr/">
+  <meta property="og:title" content="Électricien à Saint-Martin-le-Vinoux | Kagelec-Services">
+  <meta property="og:description" content="Installation, rénovation, maintenance et dépannage électrique pour particuliers et professionnels à Saint-Martin-le-Vinoux.">
+  <title>Électricien à Saint-Martin-le-Vinoux | Kagelec-Services</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Electrician",
+      "name": "Kagelec-Services",
+      "url": "https://kagelec-services.fr/",
+      "description": "Installation, rénovation, maintenance et dépannage électrique pour particuliers et professionnels.",
+      "telephone": "+33752210084",
+      "email": "kagelec817@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Saint-Martin-le-Vinoux",
+        "addressRegion": "Auvergne-Rhône-Alpes",
+        "addressCountry": "FR"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      }
+    }
+  </script>
   <style>
     :root {
       --navy: #101b28;
@@ -267,6 +297,26 @@
     .contact-links { display: grid; gap: 12px; justify-items: start; }
     .contact-links a:not(.button) { text-decoration: underline; text-underline-offset: 4px; font-size: 14px; }
 
+    .location { padding: 0 0 80px; }
+    .location-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    .location h2 { margin: 10px 0 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
+    .location-link { color: var(--teal); font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+    .location-link:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .location-map {
+      width: 100%;
+      height: 380px;
+      display: block;
+      border: 0;
+      border-radius: 24px;
+      background: #e3eee4;
+    }
+
     footer { padding: 40px 0 20px; background: #0b151f; color: #c1d0d2; }
     .footer-grid { display: flex; justify-content: space-between; gap: 30px; }
     footer .brand { color: white; }
@@ -308,6 +358,8 @@
       .about-grid { gap: 35px; }
       .about-art { min-height: 270px; }
       .contact-box { grid-template-columns: 1fr; padding: 35px 26px; }
+      .location-head { align-items: start; flex-direction: column; }
+      .location-map { height: 300px; }
       .footer-links { margin-top: 25px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -348,7 +400,7 @@
     <section class="hero" id="accueil">
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">Installation · rénovation · dépannage</span>
+          <span class="eyebrow">Électricien à Saint-Martin-le-Vinoux</span>
           <h1>Votre électricité,<br><em>entre de bonnes mains.</em></h1>
           <p>Kagelec-Services accompagne particuliers et professionnels dans leurs projets électriques à Saint-Martin-le-Vinoux.</p>
           <div class="hero-actions">
@@ -482,6 +534,18 @@
             <small>Lundi au vendredi · 8h–19h</small>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="location" id="localisation" aria-labelledby="location-title">
+      <div class="wrap">
+        <div class="location-head">
+          <div>
+            <span class="eyebrow">Localisation</span>
+            <h2 id="location-title">Retrouvez-nous à Saint-Martin-le-Vinoux</h2>
+          </div>
+          <a class="location-link" href="https://www.google.com/maps/search/?api=1&amp;query=Saint-Martin-le-Vinoux%2C%20Auvergne-Rh%C3%B4ne-Alpes%2C%20France" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps ↗</a>
+        </div>
+        <iframe class="location-map" title="Carte de Saint-Martin-le-Vinoux, localisation de Kagelec-Services" src="https://maps.google.com/maps?q=Saint-Martin-le-Vinoux%2C%20Auvergne-Rh%C3%B4ne-Alpes%2C%20France&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </section>
   </main>
